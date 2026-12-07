@@ -1,0 +1,4 @@
+a.image_link.btn-dark img {
+    height: 200px;
+    object-fit: cover;
+}

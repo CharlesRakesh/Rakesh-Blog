@@ -1,0 +1,1306 @@
+{
+    "status": "ok",
+    "totalResults": 10029,
+    "articles": [
+        {
+            "source": {
+                "id": null,
+                "name": "Gizmodo.com"
+            },
+            "author": "Rhett Jones",
+            "title": "New Bitcoin Protocol Makes Payments Easier",
+            "description": "Bitcoin is getting some Ethereum-like features.",
+            "url": "https://gizmodo.com/new-bitcoin-protocol-makes-payments-easier-2000675741",
+            "urlToImage": "https://gizmodo.com/app/uploads/2024/04/0ddbd47a359dbefbb14c16d0ffe99a95.jpg",
+            "publishedAt": "2025-10-22T20:44:30Z",
+            "content": "On Tuesday, Ark Labs announced the public beta launch of the highly anticipated (at least among Bitcoin purists) Arkade, which is a new upper-layer network protocol built on top of the base Bitcoin b… [+5273 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Gizmodo.com"
+            },
+            "author": "Lucas Ropek",
+            "title": "Under Trump, ‘Bitcoin Jesus’ May Be Redeemed",
+            "description": "A new report claims that Roger Ver may have reached a deal with the government.",
+            "url": "https://gizmodo.com/under-trump-bitcoin-jesus-may-be-redeemed-2000670784",
+            "urlToImage": "https://gizmodo.com/app/uploads/2025/10/Roger-Ver-1200x675.jpg",
+            "publishedAt": "2025-10-10T13:50:09Z",
+            "content": "Ever since the crypto industry helped bankroll his presidential campaign last year, Trump and the HODLers have been on pretty good terms. The Trump family is busy launching its own crypto ventures wh… [+2568 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Gizmodo.com"
+            },
+            "author": "Rhett Jones",
+            "title": "The $460 Billion Quantum Bitcoin Treasure Hunt",
+            "description": "Satoshi’s early bitcoin stash creates massive opportunity for quantum computing startups.",
+            "url": "https://gizmodo.com/the-460-billion-quantum-bitcoin-treasure-hunt-2000679398",
+            "urlToImage": "https://gizmodo.com/app/uploads/2024/10/A-Statue-of-the-Mysterious-Bitcoin-Inventor-Satoshi-Nakamoto-in-Budapest-Park.jpg",
+            "publishedAt": "2025-10-30T14:10:19Z",
+            "content": "Earlier this month, researchers claimed a major breakthrough had occurred for quantum computing in terms of proving a verifiable advantage over traditional computers. This was then followed up by Goo… [+4884 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Gizmodo.com"
+            },
+            "author": "Kyle Torpey",
+            "title": "Is Bitcoin Facing Another Civil War?",
+            "description": "A controversy over spam prompted a new bitcoin fork proposal that's being mocked as a \"clownshow.\"",
+            "url": "https://gizmodo.com/is-bitcoin-facing-another-civil-war-2000677968",
+            "urlToImage": "https://gizmodo.com/app/uploads/2025/10/bitcoin_civil_war-1200x675.jpg",
+            "publishedAt": "2025-10-28T15:10:39Z",
+            "content": "One of the most uncertain times during Bitcoins history was the so-called block size war, where the technical debate over how the network should scale to more users, among other disagreements, led to… [+7440 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Gizmodo.com"
+            },
+            "author": "Matt Novak",
+            "title": "Bitcoin Price Plunges as Crypto Traders Get Nervous About Future",
+            "description": "Fed chair Jerome Powell made some on Wall Street uneasy when he signaled that another rate cut was no guarantee when the Fed meets again.",
+            "url": "https://gizmodo.com/bitcoin-price-plunges-as-crypto-traders-get-nervous-about-future-2000679860",
+            "urlToImage": "https://gizmodo.com/app/uploads/2025/07/bitcoin-photo-1200x675.jpg",
+            "publishedAt": "2025-10-30T23:15:50Z",
+            "content": "Bitcoin plunged over 4% on Thursday, falling as low as $106,290, as crypto traders reacted to signals from both the Federal Reserve and President Donald Trump. In short, crypto world seems nervous ab… [+2422 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Gizmodo.com"
+            },
+            "author": "Kyle Torpey",
+            "title": "Bitcoin Price Slumps as Wall Street Prepares for Crypto ETF Frenzy",
+            "description": "It's been a rough week for crypto.",
+            "url": "https://gizmodo.com/bitcoin-price-slumps-as-wall-street-prepares-for-crypto-etf-frenzy-2000673653",
+            "urlToImage": "https://gizmodo.com/app/uploads/2025/08/mining-1-1200x675.jpg",
+            "publishedAt": "2025-10-17T17:40:25Z",
+            "content": "Earlier this month, bitcoin was on top of the world, hitting yet another new all-time high of roughly $125,000. Around the same time, applications for a large number of increasingly speculative crypt… [+4095 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Gizmodo.com"
+            },
+            "author": "Kyle Torpey",
+            "title": "Crypto’s Reliance on Centralized Infrastructure Exposed by AWS Outage",
+            "description": "\"Immutable.\" You keep using that word. I do not think it means what you think it means.",
+            "url": "https://gizmodo.com/cryptos-reliance-on-centralized-infrastructure-exposed-by-aws-outage-2000676251",
+            "urlToImage": "https://gizmodo.com/app/uploads/2025/10/bitcoin_cryptocurrency_price-1200x675.jpg",
+            "publishedAt": "2025-10-23T17:35:57Z",
+            "content": "Earlier this week, an outage at Amazon Web Services (AWS) led to temporary downtimes for a vast number of web apps and services, including end-to-end encrypted messenger Signal. In response, many tec… [+4926 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Gizmodo.com"
+            },
+            "author": "Kyle Torpey",
+            "title": "Signal President Spars With Elon Musk Over Trust in Private Messengers",
+            "description": "One of the world's least trustworthy men doesn't trust Signal anymore.",
+            "url": "https://gizmodo.com/signal-president-spars-with-elon-musk-over-trust-in-private-messengers-2000674571",
+            "urlToImage": "https://gizmodo.com/app/uploads/2025/09/elon-musk-sept-21-1200x675.jpg",
+            "publishedAt": "2025-10-20T21:05:10Z",
+            "content": "On Monday, a major outage at Amazon Web Services affected a large number of websites and apps, including end-to-end encrypted messenger Signal. In response, X Executive Chairman and Chief Technical O… [+4571 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "TheStreet"
+            },
+            "author": "Anand Sinha",
+            "title": "91-year-old fast food chain launches limited-edition Steakburger",
+            "description": "Popular American fast food chain Steak 'n Shake is launching a limited-edition Bitcoin Steakburger to celebrate five months of it beginning to accept Bitcoin...",
+            "url": "https://www.thestreet.com/crypto/91-year-old-fast-food-chain-bitcoin-burger",
+            "urlToImage": "https://media.zenfs.com/en/thestreet_881/8fb001290e362b965467979554175730",
+            "publishedAt": "2025-10-16T18:31:02Z",
+            "content": "Popular American fast food chain Steak 'n Shake is launching a limited-edition Bitcoin Steakburger to celebrate five months of it beginning to accept Bitcoin payments, it announced on Oct. 16.\r\nFound… [+1716 chars]"
+        },
+        {
+            "source": {
+                "id": "wired",
+                "name": "Wired"
+            },
+            "author": "Joel Khalili",
+            "title": "Donald Trump's Truth Social Is Launching a Polymarket Competitor",
+            "description": "As crypto-based prediction services attract a flood of attention and capital, the US president’s social media platform has announced plans to muscle in.",
+            "url": "https://www.wired.com/story/trump-truth-social-launches-prediction-market/",
+            "urlToImage": "https://media.wired.com/photos/6900edef7aae27c1fefa79c9/191:100/w_1280,c_limit/Truth-Social-Crypto-Betting-Business-2191665596.jpg",
+            "publishedAt": "2025-10-28T18:51:45Z",
+            "content": "If you had to point to one reason [crypto prediction markets] are able to come back to the US, you have to point to the Trump administration, says Zach Hamilton, founder of crypto startup Sarcophagus… [+2084 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "Bloomberg",
+            "title": "Chanos Says He's 'Agnostic' on Bitcoin",
+            "description": "Jim Chanos, president and founder of Chanos & Co., discusses his views on Bitcoin with Scarlet Fu on \"Bloomberg Markets.\"",
+            "url": "https://finance.yahoo.com/video/chanos-says-hes-agnostic-bitcoin-171840552.html",
+            "urlToImage": "https://s.yimg.com/ny/api/res/1.2/wE0gdycWAFIIaG6wocZJYw--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NzU-/https://media.zenfs.com/en/bloomberg_markets_video_2/cbb64bdb257d8c46a5a754a7240d82e4",
+            "publishedAt": "2025-10-22T17:18:40Z",
+            "content": "Jim Chanos, president and founder of Chanos &amp; Co., discusses his views on Bitcoin with Scarlet Fu on \"Bloomberg Markets.\""
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "Ines Ferré",
+            "title": "Gold steadies, bitcoin plunges as debasement trade rally comes to a halt",
+            "description": "Gold steadied after a choppy ride on Wednesday, while bitcoin tumbled as this year's hottest rallies faded.",
+            "url": "https://finance.yahoo.com/news/gold-steadies-bitcoin-plunges-as-debasement-trade-rally-comes-to-a-halt-202631226.html",
+            "urlToImage": "https://s.yimg.com/ny/api/res/1.2/Xd1.ol.9NJu.JH5rmvfOpA--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD04MDA-/https://s.yimg.com/os/creatr-uploaded-images/2025-10/a111f3b0-ae8f-11f0-bddd-bff12ed17c66",
+            "publishedAt": "2025-10-22T20:26:31Z",
+            "content": "Gold (GC=F) prices stabilized on Wednesday following the worst intraday drop in more than 12 years, but one of this year's hottest rallies remained largely on pause.\r\nFutures for the yellow metal fli… [+2966 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "BeInCrypto"
+            },
+            "author": "Landon Manning",
+            "title": "$100 Million Lost in One Hour: Bitcoin Drops Spark Rampaging Liquidations",
+            "description": "Retail traders drive $700 million Bitcoin liquidations as BTC falls quickly despite strong institutional buying and ETF inflows.",
+            "url": "https://beincrypto.com/bitcoin-liquidation-retail-impact/",
+            "urlToImage": "https://s.yimg.com/ny/api/res/1.2/Ihep7vKwErjJvUZZLRUOeQ--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NzU-/https://media.zenfs.com/en/beincrypto_us_662/71f755f833df64f1914c94d14f1cd9aa",
+            "publishedAt": "2025-10-09T18:40:25Z",
+            "content": "Bitcoin price analysis. Photo by BeInCrypto\r\nRetail Bitcoin traders made themselves heard today, causing $700 million in crypto liquidations. The price of BTC fell by around $4,000 as on-chain activi… [+2360 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "Yahoo Finance Video",
+            "title": "Bitcoin has more room to run in October: A closer look",
+            "description": "Bitcoin (BTC-USD) rises to kick off October — historically the cryptocurrency's strongest month. Yahoo Finance Senior Reporter Ines Ferré outlines some...",
+            "url": "https://finance.yahoo.com/video/bitcoin-more-room-run-october-203130946.html",
+            "urlToImage": "https://s.yimg.com/ny/api/res/1.2/miuApA7UCv4GhMB87earzA--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NzY-/https://s.yimg.com/os/creatr-uploaded-images/2025-10/47aced40-9fce-11f0-b7eb-96196b9806be",
+            "publishedAt": "2025-10-02T20:31:30Z",
+            "content": "All right, Bitcoin peaking back above $120,000 on Thursday \r\nand there may be more gas in the tank. October is traditionally a strong month for the cryptocurrency and as Fray joins us now to discuss … [+1450 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Coinspeaker"
+            },
+            "author": "Hamza Tariq",
+            "title": "Trump Insider Whale Holds $340 Million in Short Position on Bitcoin",
+            "description": "Amid the fluctuation in Bitcoin BTC $110 436 24h volatility: 2.1% Market cap: $2.20 T Vol. 24h: $73.81 B price, one whale trader called “Trump Insider Whale”...",
+            "url": "https://www.coinspeaker.com/trump-insider-whale-holds-340-million-in-short-position-on-bitcoin/",
+            "urlToImage": "https://media.zenfs.com/en/coinspeaker_us_106/ce51021705fb031f19ab44f4b38a5343",
+            "publishedAt": "2025-10-14T13:32:23Z",
+            "content": "Amid the fluctuation in Bitcoin price, one whale trader called Trump Insider Whale has increased their short position.\r\nAccording to Arkham Intelligence, the trader is now short $340 million on BTC. … [+2058 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "BeInCrypto"
+            },
+            "author": "Kamina Bashir",
+            "title": "Bitcoin Whales Lose Patience as Average Dormancy Hits Monthly High in October",
+            "description": "Rising Bitcoin dormancy and whale movements hint at profit-taking, but analysts still see BTC climbing toward $140,000 in early 2026.",
+            "url": "https://beincrypto.com/bitcoin-onchain-data-signals-profit-taking-by-whales/",
+            "urlToImage": "https://s.yimg.com/ny/api/res/1.2/LRcUxwgLx7jK6ZY6Hl7YuQ--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NzU-/https://media.zenfs.com/en/beincrypto_us_662/f212c054d89aa7d42c4150b0ca145ca6",
+            "publishedAt": "2025-10-08T05:10:30Z",
+            "content": "Dormant Bitcoin Wallet, Whales bitcoin. Photo by BeInCrypto\r\nBitcoins (BTC) on-chain metrics are signaling a notable shift in behavior among long-term whales, with average dormancy climbing to its hi… [+2762 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "South China Morning Post",
+            "title": "How anonymous is bitcoin? US seizure of tycoon's US$13 billion in tokens raises questions",
+            "description": "The seizure by US authorities of US$13.4 billion worth of bitcoin from an alleged Cambodian criminal has raised questions over the safety of the digital...",
+            "url": "https://finance.yahoo.com/news/anonymous-bitcoin-us-seizure-tycoons-093000044.html",
+            "urlToImage": "https://s.yimg.com/ny/api/res/1.2/GPYlMYtqikSpcZbkWYRH7g--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD04NTc-/https://media.zenfs.com/en/south_china_morning_post_us_228/987ae97535c7adec4f7fde570934d846",
+            "publishedAt": "2025-10-17T09:30:00Z",
+            "content": "The seizure by US authorities of US$13.4 billion worth of bitcoin from an alleged Cambodian criminal has raised questions over the safety of the digital assets and prompted frantic speculation in the… [+5470 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "Monique Mulima",
+            "title": "Strategy Rises as Saylor Sees Exemption from 15% Corporate Tax",
+            "description": "As Bitcoin prices gained this year, Strategy expected in 2026 to be subject to the 15% corporate alternative minimum tax, which applies to companies...",
+            "url": "https://finance.yahoo.com/news/strategy-rises-saylor-sees-exemption-130608333.html",
+            "urlToImage": "https://s.yimg.com/ny/api/res/1.2/JYnKiiiXgqMpORCYlK0Htw--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD04MDA-/https://media.zenfs.com/en/bloomberg_holding_pen_162/e59bdc3a6a74a140fc4a6ec8f417bcba",
+            "publishedAt": "2025-10-01T13:06:08Z",
+            "content": "(Bloomberg) -- Strategy Inc. shares rose as much as 3.7% in premarket trading Wednesday after the Bitcoin treasury company founded by Michael Saylor said that it will no longer be subject to the US c… [+1101 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "BeInCrypto"
+            },
+            "author": "Oluwapelumi Adejumo",
+            "title": "This Crypto Trader Made $160 Million Profit During Trump’s Market Bloodbath",
+            "description": "A crypto whale made over $160 million in just 30 hours by shorting Bitcoin and Ethereum during a sharp market downturn.",
+            "url": "https://beincrypto.com/crypto-whale-makes-millions-in-profit-during-market-crash/",
+            "urlToImage": "https://s.yimg.com/ny/api/res/1.2/.W75w_pNBF0HHyCdM8r6JQ--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NzU-/https://media.zenfs.com/en/beincrypto_us_662/d644cacb43e3460b3e6d4f20ecb1ff71",
+            "publishedAt": "2025-10-11T09:09:33Z",
+            "content": "Bitcoin buy, bitcoin risk, bitcoin bear market, bitcoin institution. Photo by BeInCrypto\r\nA crypto whale has pocketed over $160 million in profits after correctly betting on Bitcoin and Ethereums rec… [+2644 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Gizmodo.com"
+            },
+            "author": "Conor King Devitt",
+            "title": "The Fed Slashed Rates. Here’s Why Crypto Prices Tumbled Anyway",
+            "description": "Jerome Powell struck a note of uncertainty amid the good news. His comments undercut the expectations of crypto traders.",
+            "url": "https://gizmodo.com/rate-cut-crypto-drop-2000678533",
+            "urlToImage": "https://gizmodo.com/app/uploads/2025/10/jerome-powell-1200x675.jpg",
+            "publishedAt": "2025-10-29T22:52:56Z",
+            "content": "The U.S. Federal Reserve announced a 25-basis-point rate cut on Wednesday, but crypto prices still slumped.\r\nA lower federal funds rate makes borrowing costs more affordable, stimulating financial ac… [+1963 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "BBC News"
+            },
+            "author": null,
+            "title": "UK sanctions two alleged leaders of scam centres",
+            "description": "Chen Zhi and Qiu Wei Ren have had assets - including 19 London properties - frozen in a US-UK operation.",
+            "url": "https://www.bbc.com/news/articles/c70jw436n0yo",
+            "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/971f/live/1de81170-a919-11f0-85e5-b7e4f930730c.jpg",
+            "publishedAt": "2025-10-14T17:39:21Z",
+            "content": "Two Chinese men accused of running \"industrial-scale\" scams tricking vulnerable victims have been sanctioned by the UK government, with their multimillion-pound properties seized.\r\nChen Zhi and Qiu W… [+2507 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Cryptonews"
+            },
+            "author": "Connor Sephton",
+            "title": "Vanguard U-Turn on Crypto ETFs Could Be Explosive for Bitcoin",
+            "description": "Vanguard is the world’s second-largest asset manager, and currently handles about $11 trillion in funds.It’s a hugely influential company given it decides...",
+            "url": "https://cryptonews.com/exclusives/vanguard-u-turn-on-crypto-etfs-could-be-explosive-for-bitcoin/",
+            "urlToImage": "https://media.zenfs.com/en/cryptonews_us_711/9d3f4d6e68080f155848193fbec8f837",
+            "publishedAt": "2025-10-01T07:06:47Z",
+            "content": "Vanguard is the world’s second-largest asset manager, and currently handles about $11 trillion in funds.\r\nIt’s a hugely influential company given it decides which products can be invested in by milli… [+4240 chars]"
+        },
+        {
+            "source": {
+                "id": "abc-news",
+                "name": "ABC News"
+            },
+            "author": "ABC News",
+            "title": "WATCH: Crypto scam almost costs woman her life savings",
+            "description": "The FBI says scams perpetrated using bitcoin ATMs cost Americans nearly $250 million in 2024, more than double the sum from the previous year.",
+            "url": "https://abcnews.go.com/US/video/crypto-scam-costs-woman-life-savings-126369926",
+            "urlToImage": "https://i.abcnewsfe.com/a/e7bd5ba3-a11d-4bc6-86bd-e0c8d0a02368/251009_abc_social_crypto1_hpMain_9x16.jpg?w=992",
+            "publishedAt": "2025-10-09T15:58:02Z",
+            "content": "<ul><li>Major challenges lie ahead for Gaza, Israel if ceasefire deal rolls out\r\n</li><li>Trump's use of the National Guard faces critical legal tests\r\n</li><li>'My kids could die': Mom begs Johnson … [+4641 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Gizmodo.com"
+            },
+            "author": "Rhett Jones",
+            "title": "Trump Is the Shitcoin President",
+            "description": "Trump ran as the bitcoin president, but stablecoins and crypto grifting have taken priority.",
+            "url": "https://gizmodo.com/trump-is-the-shitcoin-president-2000677483",
+            "urlToImage": "https://gizmodo.com/app/uploads/2025/10/trump_bitcoin-1200x675.jpg",
+            "publishedAt": "2025-10-27T17:05:12Z",
+            "content": "While campaigning for president, Donald Trump made a stop at the Bitcoin 2024 conference to establish himself as the candidate who would fight for the rights of Bitcoin users and embrace this new fin… [+6626 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Gizmodo.com"
+            },
+            "author": "AJ Dellinger",
+            "title": "Tech Bros Are Obsessed With Statue-Maxxing",
+            "description": "Markers of a dying empire.",
+            "url": "https://gizmodo.com/tech-bros-are-obsessed-with-statue-maxxing-2000673718",
+            "urlToImage": "https://gizmodo.com/app/uploads/2025/10/elon_statue-1200x675.jpg",
+            "publishedAt": "2025-10-18T13:00:20Z",
+            "content": "If the Statue of Liberty is a symbol of America at its best, welcoming any and all seeking freedom and opportunity to our shores, it’s only right that we get a statue that represents the worst of Ame… [+3594 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "TheStreet"
+            },
+            "author": "Anushka Basu",
+            "title": "Cardano wipes out two-thirds of its intraday gains in few hours",
+            "description": "Cardano is back in the spotlight on October 13, for its price swings and analysts' take on it. Earlier today, ADA temporarily experienced a nearly 12...",
+            "url": "https://www.thestreet.com/crypto/trading/cardano-wipes-out-in-few-hours",
+            "urlToImage": "https://media.zenfs.com/en/thestreet_881/fbc3c54d9d76348ba947f00762989147",
+            "publishedAt": "2025-10-13T21:15:00Z",
+            "content": "Cardano is back in the spotlight on October 13, for its price swings and analysts' take on it.\r\nEarlier today, ADA temporarily experienced a nearly 12% increase in value after the brutal crypto marke… [+2257 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "TheStreet"
+            },
+            "author": "Pooja Rajkumari",
+            "title": "Binance co-founder makes bold Bitcoin prediction",
+            "description": "Binance co-founder and ex-CEO Changpeng “CZ” Zhao has once again expressed his long-term bullish outlook for Bitcoin (BTC), predicting that it will...",
+            "url": "https://www.thestreet.com/crypto/binance-founder-bitcoin-prediction-gold-market-cap",
+            "urlToImage": "https://media.zenfs.com/en/thestreet_881/f6997ca07a3cf58a11c795958ad6c293",
+            "publishedAt": "2025-10-20T21:59:09Z",
+            "content": "Binance co-founder and ex-CEO Changpeng CZ Zhao has once again expressed his long-term bullish outlook for Bitcoin (BTC), predicting that it will eventually surpass gold's valuation.\r\nOn Oct. 20, Zha… [+1439 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": null,
+            "title": "0.46 Bitcoin to USD: Veteran Trader Peter Brandt Says Bitcoin’s Bull Market Peak Could Arrive Any Day",
+            "description": null,
+            "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_d8e3b06b-cede-4702-8be6-52b6f98797b3",
+            "urlToImage": null,
+            "publishedAt": "2025-10-09T10:30:32Z",
+            "content": "If you click 'Accept all', we and our partners, including 237 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use … [+714 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "Alyssa Ochs",
+            "title": "Elon Musk raises eyebrows with unexpected statement about bitcoin: 'It is impossible to fake'",
+            "description": "It's possible that Musk's views on bitcoin may influence some people's decisions.",
+            "url": "https://finance.yahoo.com/news/elon-musk-raises-eyebrows-unexpected-003000692.html",
+            "urlToImage": "https://s.yimg.com/ny/api/res/1.2/mJsXqzd2OlS_ZMSyTBNpGg--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD04MDA-/https://media.zenfs.com/en/the_cool_down_737/381a7fb99ff0bc0a43b426d2dd1171aa",
+            "publishedAt": "2025-10-31T00:30:00Z",
+            "content": "After years of criticizing bitcoin's high energy consumption, Tesla CEO Elon Musk may have changed his viewpoint.\r\nAs Decrypt reported, Musk recently praised bitcoin's energy use and wrote in a socia… [+2773 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "BeInCrypto"
+            },
+            "author": "Landon Manning",
+            "title": "220,000 Bitcoin Addresses Vulnerable: US Government Revealed Novel Exploit",
+            "description": "US exploit reveals major Bitcoin wallet flaw; 220,000 addresses at risk from weak key generation. Check your security exposure.",
+            "url": "https://beincrypto.com/bitcoin-wallet-vulnerability-us-government-exploit/",
+            "urlToImage": "https://s.yimg.com/ny/api/res/1.2/WU2oz3PT8co42Yi1Uia0NQ--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NzU-/https://media.zenfs.com/en/beincrypto_us_662/18905c7f419de20919a0498bf2585c64",
+            "publishedAt": "2025-10-16T19:44:38Z",
+            "content": "kinto shuts down, altcoin crashes. Photo by BeInCrypto\r\nA new mystery has been solved, as the US government used an unknown exploit to seize Bitcoin wallets. 220,000 wallets are impacted, many of whi… [+2421 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "BeInCrypto"
+            },
+            "author": "Paul Kim",
+            "title": "Pro Trader Gives Bitcoin Warning Based On 1970s Soybean Crash",
+            "description": "Peter Brandt warns Bitcoin may have topped, citing a 1970s soybean pattern and forecasting a drop to $60k. Another analyst disputes this.",
+            "url": "https://beincrypto.com/bitcoin-warning-1970s-soybean-crash/",
+            "urlToImage": "https://s.yimg.com/ny/api/res/1.2/1kbSHDgEOFAOic1xClNVIQ--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NzU-/https://media.zenfs.com/en/beincrypto_us_662/d3ee74683126e890921cbd1d91b4e05d",
+            "publishedAt": "2025-10-22T14:03:20Z",
+            "content": "Bitcoin buy, bitcoin risk, bitcoin bear market, bitcoin institution. Photo by BeInCrypto\r\nA debate is heating up among top market analysts. This follows veteran cryptocurrency trader Peter Brandt's s… [+2360 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Cryptonews"
+            },
+            "author": "Amin Ayan",
+            "title": "Tucker Carlson Suggests Bitcoin Creator Satoshi Nakamoto May Have Ties to CIA",
+            "description": "American conservative commentator Tucker Carlson has suggested that Bitcoin’s mysterious creator, Satoshi Nakamoto, may be linked to US intelligence agencies...",
+            "url": "https://cryptonews.com/news/tucker-carlson-suggests-bitcoin-creator-satoshi-nakamoto-may-have-ties-to-cia/",
+            "urlToImage": "https://media.zenfs.com/en/cryptonews_us_711/192cfa8f6e595031160bf7ea9b55e82c",
+            "publishedAt": "2025-10-23T13:04:12Z",
+            "content": "American conservative commentator Tucker Carlson has suggested that Bitcoins mysterious creator, Satoshi Nakamoto, may be linked to US intelligence agencies.\r\nKey Takeaways:\r\n<ul><li>Tucker Carlson s… [+3235 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "BeInCrypto"
+            },
+            "author": "andrew.packer",
+            "title": "Are Crypto Income ETFs Really Profitable? Analyzing The Booming TradFi Trend",
+            "description": "Crypto income ETFs promise high yields but often bleed value. Learn why these funds underperform and which funds are a smarter choice.",
+            "url": "https://beincrypto.com/crypto-income-etfs-high-yield-trap/",
+            "urlToImage": "https://s.yimg.com/ny/api/res/1.2/1e0EoTCliY41NxpvKKKrbw--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NzU-/https://media.zenfs.com/en/beincrypto_us_662/d9ca34a205a88d06858092eeda4d14c7",
+            "publishedAt": "2025-10-22T19:13:21Z",
+            "content": "altcoin etf, etf approval, etf risk crypto. Photo by BeInCrypto\r\nThe first wave of crypto ETFs allowed investors to onboard crypto assets into traditional brokerage accounts and tax-advantaged retire… [+5476 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Coinspeaker"
+            },
+            "author": "Godfrey Benjamin",
+            "title": "Bitcoin and Quantum Threat, Analyst Reveals Timeline to Act",
+            "description": "Although many entities have said that quantum computing may not be able to break Bitcoin BTC $121 378 24h volatility: 0.3% Market cap: $2.42 T Vol. 24h...",
+            "url": "https://www.coinspeaker.com/bitcoin-and-quantum-threat-analyst-reveals-timeline-to-act/",
+            "urlToImage": "https://media.zenfs.com/en/coinspeaker_us_106/47e6255bf22b0b0522e8dbb9ca3eb99a",
+            "publishedAt": "2025-10-09T10:09:47Z",
+            "content": "Although many entities have said that quantum computing may not be able to break Bitcoin cryptography soon, Charles Edwards, a crypto analyst, thinks the time to act to prevent this is closer. In his… [+1979 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Cryptonews"
+            },
+            "author": "Connor Sephton",
+            "title": "Bitcoin’s Record High: What Will Happen Next, and Is It Unwise to Invest Now?",
+            "description": "Bitcoin is back in all-time high territory. The US government shutdown’s helped propel the world’s biggest cryptocurrency beyond $125,000 as investors dump...",
+            "url": "https://cryptonews.com/exclusives/bitcoins-record-high-what-will-happen-next-and-is-it-unwise-to-invest-now/",
+            "urlToImage": "https://media.zenfs.com/en/cryptonews_us_711/fac23687be3a095ca094d51491bfbfbb",
+            "publishedAt": "2025-10-06T20:10:05Z",
+            "content": "Bitcoin is back in all-time high territory. The US government shutdown’s helped propel the world’s biggest cryptocurrency beyond $125,000 as investors dump dollars and seek harder assets instead.\r\nWe… [+4270 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "Khyathi Dalal",
+            "title": "Bitcoin At $113,000 Waiting For 'Final Rotation' As Analyst Forecasts One Last Dominance Push",
+            "description": "Bitcoin (CRYPTO: BTC) is hovering around $113,000 as analysts expect the crypto king to stage a dominance rebound in the upcoming month. What Happened...",
+            "url": "https://finance.yahoo.com/news/bitcoin-113-000-waiting-final-153729531.html",
+            "urlToImage": "https://media.zenfs.com/en/Benzinga/e4f4ac8bf2b9b87a278f4871be83e9e1",
+            "publishedAt": "2025-09-30T15:37:21Z",
+            "content": "Bitcoin (CRYPTO: BTC) is hovering around $113,000 as analysts expect the crypto king to stage a dominance rebound in the upcoming month.\r\nWhat Happened: Crypto analyst Benjamin Cowenexpects Bitcoin d… [+1868 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Coinspeaker"
+            },
+            "author": "Ibrahim Ajibade",
+            "title": "Dormant Bitcoin Wallets Move $3.93B as Profit-Taking Sparks $620M Crypto Liquidations",
+            "description": "Bitcoin BTC $123 636 24h volatility: 1.2% Market cap: $2.46 T Vol. 24h: $64.83 B price touched new all-time highs above $126,192 on Monday, October 6, before...",
+            "url": "https://www.coinspeaker.com/dormant-bitcoin-wallets-move-3-93b-as-profit-taking-sparks-620m-crypto-liquidations/",
+            "urlToImage": "https://media.zenfs.com/en/coinspeaker_us_106/2273c91ac763728b6de226c536b93d49",
+            "publishedAt": "2025-10-07T21:03:27Z",
+            "content": "Bitcoin price touched new all-time highs above $126,192 on Monday, October 6, before retreating 4% toward $120,000 amid intense profit-taking on Tuesday. On-chain data shows the pullback coincided wi… [+2545 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "TheStreet"
+            },
+            "author": "Anushka Basu",
+            "title": "Man who made $100M on Black Monday now sets eyes on Bitcoin",
+            "description": "The legendary trader who made $100 million during 1987’s Black Monday now says Bitcoin, gold, and the Nasdaq are today’s “fastest horses”.",
+            "url": "https://www.thestreet.com/crypto/investing/100m-bitcoin-on-black-monday",
+            "urlToImage": "https://media.zenfs.com/en/thestreet_881/e02fde83cdcd4fe2e01774984a40c751",
+            "publishedAt": "2025-10-06T23:36:10Z",
+            "content": "Paul Tudor Jones, a billionaire hedge fund manager well-known for shorting an overheated stock market ahead of its historic collapse on Black Monday in 1987 to earn an estimated $100 million, is sign… [+2413 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "BeInCrypto"
+            },
+            "author": "Mohammad Shahid",
+            "title": "Satoshi-Era Bitcoin Whale Awakens After 14 Years: Will It Move BTC Price?",
+            "description": "A 14-year-old Satoshi-era Bitcoin wallet just moved $16 million in BTC after years of silence, sparking market speculation and crash fears.",
+            "url": "https://beincrypto.com/satoshi-era-bitcoin-whale-moves-millions/",
+            "urlToImage": "https://s.yimg.com/ny/api/res/1.2/bWMjQkGcyxXldHGbfS4zyQ--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NzU-/https://media.zenfs.com/en/beincrypto_us_662/1c6a8017b7f88c658faf4dd563fb7a83",
+            "publishedAt": "2025-10-23T20:48:28Z",
+            "content": "BITCOIN liquidity, bitcoin price, bitcoin whale. Photo by BeInCrypto\r\nA Bitcoin wallet dating back to the cryptocurrencys earliest days has just come to life after more than 14 years of inactivity. \r… [+3158 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Cryptonews"
+            },
+            "author": "Amin Ayan",
+            "title": "Analyst: Bitcoin Could Turn Parabolic or End Bull Run Within 100 Days",
+            "description": "Bitcoin’s bull market may be approaching a decisive moment, according to trader Tony “The Bull” Severino, who says the cryptocurrency could either surge into...",
+            "url": "https://cryptonews.com/news/bitcoin-could-turn-parabolic-or-end-bull-run-within-100-days-says-analyst/",
+            "urlToImage": "https://media.zenfs.com/en/cryptonews_us_711/5aa49e54985f5a215df7fd9865c3047f",
+            "publishedAt": "2025-10-09T13:24:16Z",
+            "content": "Bitcoins bull market may be approaching a decisive moment, according to trader Tony The Bull Severino, who says the cryptocurrency could either surge into a parabolic rally or mark the end of its cur… [+3489 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Gizmodo.com"
+            },
+            "author": "Conor King Devitt",
+            "title": "Ledger Wants Its Latest Crypto Wallet to Take on Sam Altman’s Eyeball-Scanning Orb",
+            "description": "As artificial intelligence bots and deepfakes make it harder to tell who is real and who isn't, crypto firms are jockeying to sell potential solutions.",
+            "url": "https://gizmodo.com/ledger-wants-its-latest-crypto-wallet-to-take-on-sam-altmans-eyeball-scanning-orb-2000676617",
+            "urlToImage": "https://gizmodo.com/app/uploads/2025/10/ledger_nano_gen_5-1200x675.jpg",
+            "publishedAt": "2025-10-25T14:00:44Z",
+            "content": "The internet is an increasingly murky space. A reportfrom the generative voice platform Resemble AI indicates scammers stole $347.2 million via deepfakes in the second quarter of 2025 alone. Videos a… [+4465 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Gizmodo.com"
+            },
+            "author": "Kyle Barr",
+            "title": "Think PC Prices Are Bad Now? You Better Buckle Up.",
+            "description": "Tariffs have already raised PC prices, but there’s even more signs PC parts will cost more.",
+            "url": "https://gizmodo.com/think-pc-prices-are-bad-now-you-better-buckle-up-2000670984",
+            "urlToImage": "https://gizmodo.com/app/uploads/2025/08/Alienware-Area-51-16-inch-18-inch-Gaming-Laptop-review-01-1200x675.jpg",
+            "publishedAt": "2025-10-10T15:45:53Z",
+            "content": "Todays PCs cost more than they ever did. While you can thank President Donald Trumps obsession with tariffs for the most recent price spikes, there are even more headaches on the way. The next wave o… [+4557 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Gizmodo.com"
+            },
+            "author": "Kyle Torpey",
+            "title": "Ethereum Foundation Researcher’s Pivot Highlights Growing Cultural Divide in Crypto",
+            "description": "Is Satoshi's original vision becoming little more than a faint memory?",
+            "url": "https://gizmodo.com/ethereum-researcher-pivot-crypto-cultural-divide-2000674151",
+            "urlToImage": "https://gizmodo.com/app/uploads/2025/10/satoshi-bust-1200x675.jpg",
+            "publishedAt": "2025-10-20T09:00:18Z",
+            "content": "On Friday, Ethereum Foundation Researcher Dankrad Feist announced he will be joining the stablecoin-focused blockchain startup Tempo, which was incubated via a partnership between fintech giant Strip… [+5183 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "TheStreet"
+            },
+            "author": "Arjun Parashar",
+            "title": "US-China new deal sends markets reeling",
+            "description": "A fresh U.S.–China trade “framework” buoyed crypto on Oct. 26 after negotiators said they reached “basic consensuses” to address tariff and export-control...",
+            "url": "https://www.thestreet.com/crypto/business/us-china-new-deal-sends-markets-reeling",
+            "urlToImage": "https://media.zenfs.com/en/thestreet_881/adb5dc95f22edf5e282d3fcf3d8b07ef",
+            "publishedAt": "2025-10-26T16:11:03Z",
+            "content": "A fresh U.S.China trade framework buoyed crypto on Oct. 26 after negotiators said they reached basic consensuses to address tariff and export-control disputes following two days of talks in Malaysia.… [+2881 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "BeInCrypto"
+            },
+            "author": "Abiodun Oladokun",
+            "title": "Bitcoin Rally Flashes Red Flags: New Highs, But Fewer Hands Are Holding the Rally",
+            "description": "BTC price rally to record highs faces risk as falling network activity hints at speculative, leverage-driven momentum.",
+            "url": "https://beincrypto.com/why-btc-price-surge-may-not-last/",
+            "urlToImage": "https://s.yimg.com/ny/api/res/1.2/.W75w_pNBF0HHyCdM8r6JQ--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NzU-/https://media.zenfs.com/en/beincrypto_us_662/d644cacb43e3460b3e6d4f20ecb1ff71",
+            "publishedAt": "2025-10-06T08:58:17Z",
+            "content": "Bitcoin buy, bitcoin risk, bitcoin bear market, bitcoin institution. Photo by BeInCrypto\r\nBitcoins recent climb to new all-time highs might not be as strong as it looks. A new report has revealed tha… [+2614 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "CoinDesk"
+            },
+            "author": "CoinDesk",
+            "title": "Trader Warns of 'Pandemonium' if Bitcoin Breaks This Critical Price Level",
+            "description": "In today's Markets Outlook, TheoTrade co-founder Don Kaufman joins CoinDesk's Jennifer Sanasie to break down crypto markets, sharing insights on a shift in...",
+            "url": "https://videos.coindesk.com/previews/ZH49W6qb",
+            "urlToImage": "https://media.zenfs.com/en/coindesk_75/0b063b09632b7099b3f22b342cdc35af",
+            "publishedAt": "2025-10-03T17:56:01Z",
+            "content": "In today's Markets Outlook, TheoTrade co-founder Don Kaufman joins CoinDesk's Jennifer Sanasie to break down crypto markets, sharing insights on a shift in bitcoin's behavior and warning of a major r… [+254 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "BeInCrypto"
+            },
+            "author": "Abiodun Oladokun",
+            "title": "Why Bitcoin Could Break Its All-Time High Sooner Than Most Expect",
+            "description": "BTC price nears all-time high as ETF inflows surge, sentiment improves, and technicals point to strong bullish momentum.",
+            "url": "https://beincrypto.com/btc-price-all-time-high-within-reach-now/",
+            "urlToImage": "https://s.yimg.com/ny/api/res/1.2/QiZCkaO5WNSxKFHSFnMCfg--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NzU-/https://media.zenfs.com/en/beincrypto_us_662/1febd7a0e12e163937fdb5229db94a35",
+            "publishedAt": "2025-10-02T10:12:34Z",
+            "content": "Bitcoin. Photo by BeInCrypto\r\nLeading digital asset Bitcoin is up 3% today, driven by renewed optimism across the broader crypto market. The rally comes as the US government shutdown weighs on the do… [+3136 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Dshr.org"
+            },
+            "author": "David.",
+            "title": "The Gaslit Asset Class",
+            "description": "James Grant invited me to address the annual conference of Grant's Interest Rate Observer . This was an intimidating prospect, the previous...",
+            "url": "https://blog.dshr.org/2025/09/the-gaslit-asset-class.html",
+            "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZX0fqPMMdG3KevN5anuO0O4Vzb2gPpCV0ipAxDl6iQODtpgJd_HhpF6M4tb9Oojlb1IkT-FtLa9nhxLbY7TcXMNJnYuLCS6yvxYcDiolSXwKHPTZ11bB-hr55RJYBwR9NM3q-7rdr8z_jgxed293EUpeU89cbjBJpPfy9NTbAlJgsOJg-_hxSrqFEs2bV/w1200-h630-p-k-no-nu/Grants.png",
+            "publishedAt": "2025-10-01T02:59:28Z",
+            "content": "James Grant invited me to address the annual conference of Grant's Interest Rate Observer. This was an intimidating prospect, the previous year's conference featured billionaires Scott Bessent and Bi… [+50963 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Techmeme.com"
+            },
+            "author": null,
+            "title": "The US DOJ seizes ~$15B in bitcoin from a man who oversaw a Cambodian \"pig butchering\" operation, in the DOJ's largest ever forfeiture; the man remains at large (Dan Mangan/CNBC)",
+            "description": "Dan Mangan / CNBC:\nThe US DOJ seizes ~$15B in bitcoin from a man who oversaw a Cambodian “pig butchering” operation, in the DOJ's largest ever forfeiture; the man remains at large  —  The Department of Justice has seized about $15 billion worth of bitcoin hel…",
+            "url": "https://www.techmeme.com/251014/p22",
+            "urlToImage": "https://image.cnbcfm.com/api/v1/image/108148783-17478442652025-05-16t173835z_1618437938_rc2bi6a3u8nb_rtrmadp_0_fintech-crypto-galaxy-digital.jpeg?v=1747844291&w=1920&h=1080",
+            "publishedAt": "2025-10-14T15:50:01Z",
+            "content": "About This Page\r\nThis is a Techmeme archive page.\r\nIt shows how the site appeared at 11:50 AM ET, October 14, 2025.\r\nThe most current version of the site as always is available at our home page.\r\nTo … [+163 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Coinspeaker"
+            },
+            "author": "Ibrahim Ajibade",
+            "title": "Ripple (XRP) Price Forecast: Will $55M Leverage Support Prevent Breakdown to $2.50?",
+            "description": "Ripple XRP $2.34 24h volatility: 16.8% Market cap: $140.16 B Vol. 24h: $12.90 B price tumbled 3%, trading as low as $2.78 on October 9, mirroring the broader...",
+            "url": "https://www.coinspeaker.com/ripple-xrp-price-forecast-will-55m-leverage-support-prevent-breakdown-to-2-50/",
+            "urlToImage": "https://media.zenfs.com/en/coinspeaker_us_106/c4eeb3599d960e8598ec19e5233a4d24",
+            "publishedAt": "2025-10-09T21:28:18Z",
+            "content": "Ripple price tumbled 3%, trading as low as $2.78 on October 9, mirroring the broader market downturn as Bitcoin’s pullback from all-time highs sparked cascading liquidations. The correction dragged X… [+2441 chars]"
+        },
+        {
+            "source": {
+                "id": "the-hill",
+                "name": "The Hill"
+            },
+            "author": "Jonathan Russo, opinion contributor",
+            "title": "Opinion - Crypto world, buckle up for the rug-pull of all time",
+            "description": "The crypto market is ripe for a rug pull, with insiders profiting from the inflated valuations of meme coins, crypto treasury stocks, and other scams...",
+            "url": "https://thehill.com/opinion/finance/5548075-crypto-rug-pull-warning/",
+            "urlToImage": "https://media.zenfs.com/en/the_hill_articles_341/62f3b7d105b304b9ac3b4fe072d15ab1",
+            "publishedAt": "2025-10-10T16:00:00Z",
+            "content": "I have, like so many others, been wrong about Bitcoin and crypto. But timing is not destination, and I believe one day there will be a rug-pull that will wipe trillions off the face of the crypto ear… [+4766 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Theregister.com"
+            },
+            "author": "Connor Jones",
+            "title": "Scattered Lapsus$ Hunters offering $10 in Bitcoin to 'endlessly harass' execs",
+            "description": "Crime group claims to have already doled out $1K to those in it 'for money and for the love of the game'\nScattered Lapsus$ Hunters has launched an unusual crowdsourced extortion scheme, offering $10 in Bitcoin to anyone willing to help pressure their alleged …",
+            "url": "https://www.theregister.com/2025/10/06/scattered_lapsus_bitcoin_reward/",
+            "urlToImage": "https://regmedia.co.uk/2024/03/04/bitcoin_shutterstock.jpg",
+            "publishedAt": "2025-10-06T15:41:58Z",
+            "content": "Scattered Lapsus$ Hunters has launched an unusual crowdsourced extortion scheme, offering $10 in Bitcoin to anyone willing to help pressure their alleged victims into paying ransoms.\r\nThe cybercrime … [+3842 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Techmeme.com"
+            },
+            "author": null,
+            "title": "Sources: JPMorgan plans to allow institutional clients globally to use their holdings of bitcoin and ether as collateral for loans by end of year (Emily Nicolle/Bloomberg)",
+            "description": "Emily Nicolle / Bloomberg:\nSources: JPMorgan plans to allow institutional clients globally to use their holdings of bitcoin and ether as collateral for loans by end of year  —  JPMorgan Chase & Co. plans to allow institutional clients to use their holdings of…",
+            "url": "https://www.techmeme.com/251024/p4",
+            "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iw.Kov1QCCg4/v0/1200x800.jpg",
+            "publishedAt": "2025-10-24T10:55:04Z",
+            "content": "About This Page\r\nThis is a Techmeme archive page.\r\nIt shows how the site appeared at 6:55 AM ET, October 24, 2025.\r\nThe most current version of the site as always is available at our home page.\r\nTo v… [+70 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Techmeme.com"
+            },
+            "author": null,
+            "title": "Block debuts Square Bitcoin, a BTC wallet allowing US-based SMBs to convert up to 50% of daily sales into BTC now and accept BTC payments starting November 10 (Mat Di Salvo/Decrypt)",
+            "description": "Mat Di Salvo / Decrypt:\nBlock debuts Square Bitcoin, a BTC wallet allowing US-based SMBs to convert up to 50% of daily sales into BTC now and accept BTC payments starting November 10  —  Starting Wednesday, merchants using the Square Bitcoin network, will be …",
+            "url": "https://www.techmeme.com/251009/p58",
+            "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/07/jack-dorsey-twitter-square-bitcoin-decrypt-style-gID_7.jpg",
+            "publishedAt": "2025-10-10T03:40:01Z",
+            "content": "About This Page\r\nThis is a Techmeme archive page.\r\nIt shows how the site appeared at 11:40 PM ET, October 9, 2025.\r\nThe most current version of the site as always is available at our home page.\r\nTo v… [+70 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "BBC News"
+            },
+            "author": null,
+            "title": "The mysterious owner of a 'scam empire' accused of stealing $14bn in crypto",
+            "description": "The Cambodian national is charged with running scam compounds that stole from people all over the world.",
+            "url": "https://www.bbc.com/news/articles/c70jz8e00g1o",
+            "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/5d76/live/4f1afe20-b01b-11f0-b2a1-6f537f66f9aa.png",
+            "publishedAt": "2025-10-23T22:27:47Z",
+            "content": "Jonathan HeadSouth East Asia correspondent\r\nJust 37 years old, Chen Zhi is accused of being \"the mastermind behind a sprawling cyber-fraud empire a criminal enterprise built on human suffering\".\r\nWit… [+9677 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "Yahoo Finance",
+            "title": "Earnings live: Amazon stock soars, Apple CEO predicts 'best-ever' holiday quarter, Reddit and Coinbase rise",
+            "description": "Third quarter earnings season is ramping up, and analysts expect S&P 500 companies grew their profits by 8% during the quarter.",
+            "url": "https://finance.yahoo.com/news/live/earnings-live-amazon-stock-soars-apple-ceo-predicts-best-ever-holiday-quarter-reddit-and-coinbase-rise-204131316.html",
+            "urlToImage": "https://s.yimg.com/ny/api/res/1.2/xfkaPYnrHLMYRVxmWJblAg--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD04Mzc-/https://s.yimg.com/os/creatr-uploaded-images/2025-09/d033dbf0-8dd7-11f0-9bef-725073505e74",
+            "publishedAt": "2025-10-30T20:41:31Z",
+            "content": "Markets are in the midst of the busiest week for third quarter earnings, with results from several Big Tech companies highlighting the calendar.\r\nSo far, the earnings season is off to a positive star… [+12794 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "BeInCrypto"
+            },
+            "author": "Aaryamann Shrivastava",
+            "title": "3 Altcoins That Could Hit All-Time Highs In The Second Week Of October",
+            "description": "Ethereum, and two toher altcoins eye new all-time highs this week as strong momentum and Bitcoin’s rally boost market optimism.",
+            "url": "https://beincrypto.com/altcoins-that-could-hit-all-time-highs-in-the-first-week-of-october/",
+            "urlToImage": "https://s.yimg.com/ny/api/res/1.2/71ogyvsGb5skh78_3tizKQ--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NzU-/https://media.zenfs.com/en/beincrypto_us_662/408dcfb59534c11b017446046a4873b5",
+            "publishedAt": "2025-10-06T13:30:00Z",
+            "content": "upbit listing, altcoin listing,. Photo by BeInCrypto\r\nWith Bitcoin forming a new all-time high over the weekend the market seems to be ecstatic at the moment. The US government shutdown is further fe… [+2838 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "Associated Press",
+            "title": "Cambodia pledges to work with South Korea after the death of a kidnapped student",
+            "description": "A senior official at Cambodia’s Interior Ministry said Wednesday his ministry will cooperate with South Korea over the death of a South Korean student...",
+            "url": "https://www.yahoo.com/news/articles/cambodia-pledges-south-korea-death-140841076.html",
+            "urlToImage": "https://s.yimg.com/cv/apiv2/social/images/yahoo_default_logo-1200x1200.png",
+            "publishedAt": "2025-10-15T14:08:41Z",
+            "content": "PHNOM PENH, Cambodia (AP) A senior official at Cambodias Interior Ministry said Wednesday his ministry will cooperate with South Korea over the death of a South Korean student allegedly kidnapped and… [+2933 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Awwwards.com"
+            },
+            "author": null,
+            "title": "Hut 8",
+            "description": "Hut 8 powers digital infrastructure across North America with high-density data centers for AI, cloud, and Bitcoin mining.",
+            "url": "https://www.awwwards.com/sites/hut-8",
+            "urlToImage": "https://assets.awwwards.com/awards/submissions/2025/09/68d143379383c188358018.png",
+            "publishedAt": "2025-10-28T00:00:00Z",
+            "content": "This website uses a colorpalette of 2 colors\r\n<ul><li></li><li></li></ul>"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Cheezburger.com"
+            },
+            "author": "Emma Saven, Emma Saven",
+            "title": "Dave tries to gift his brother-in-law, Mark's, 1978 Porsche 911 to his 16-year-old son without permission, so Mark kicks him out and gets revenge by calling Dave's boss, costing him major promotion: 'Who tries to give away a $60,000 asset that isn't his?'",
+            "description": "Every boy dreams of the day he'll receive a Porsche for his 16th birthday, but for most, that's all it is: a wishful dream. Unless, of course, you're the child of a lord, a duchess, or someone who invested in Bitcoin back in 2013. So it's no surprise that thi…",
+            "url": "https://cheezburger.com/42995717/dave-tries-to-gift-his-brother-in-law-marks-1978-porsche-911-to-his-16-year-old-son-without",
+            "urlToImage": "https://i.chzbgr.com/thumb1200/42995717/h2CD586F5/permission-so-mark-kicks-him-out-and-gets-revenge-by-calling-daves-boss-costing-him-major-promotion",
+            "publishedAt": "2025-10-29T23:00:00Z",
+            "content": "Every boy dreams of the day he'll receive a Porsche for his 16th birthday, but for most, that's all it is: a wishful dream. Unless, of course, you're the child of a lord, a duchess, or someone who in… [+1036 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Forbes"
+            },
+            "author": "Billy Bambrough, Senior Contributor, \n Billy Bambrough, Senior Contributor\n https://www.forbes.com/sites/billybambrough/",
+            "title": "Bitcoin Is Suddenly On The Brink As Crypto Braces For ‘Death Knell’ $100,000 Price Game-Changer",
+            "description": "Bitcoin traders have said a bitcoin price rally could mean the price never drops below $100,000 again….",
+            "url": "https://www.forbes.com/sites/digital-assets/2025/10/28/bitcoin-is-suddenly-on-the-brink-amid-death-knell-100000-price-game-changer/",
+            "urlToImage": "https://imageio.forbes.com/specials-images/imageserve/68650c9216eb90a8fe28eb6c/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+            "publishedAt": "2025-10-28T22:16:05Z",
+            "content": "Bitcoin and crypto prices have swung wildly in recent weeks as Wall Street quietly gears up for a major, $6.6 trillion Federal Reserve flip.\r\nSign up now for \r\nCryptoCodex\r\nA free crypto newsletter t… [+3360 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Forbes"
+            },
+            "author": "Clem Chambers, Senior Contributor, \n Clem Chambers, Senior Contributor\n https://www.forbes.com/sites/investor/people/clem/",
+            "title": "Bitcoin Crash: A Canary In The Coal Mine",
+            "description": "Bitcoin has crashed – not the sort of typical bitcoin meltdown, but an old-school, equity-style crash of around 25%.",
+            "url": "https://www.forbes.com/sites/digital-assets/2025/10/19/bitcoin-crash-a-canary-in-the-coal-mine/",
+            "urlToImage": "https://imageio.forbes.com/specials-images/imageserve/67c853fb55ad7594984ea5c9/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+            "publishedAt": "2025-10-19T11:25:31Z",
+            "content": "Bitcoin in recession global market crisis stock red price drop arrow down chart fall, Money losing moving economic inflation deflation investment loss crash, 3d rendering\r\ngetty\r\nBitcoin has crashed … [+2923 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Ritholtz.com"
+            },
+            "author": "Barry Ritholtz",
+            "title": "10 Thursday AM Reads",
+            "description": "My morning train WFH reads: • A “Fairly Highly Valued” Market”: The Fed Chair Opines on Stocks, but should we listen? (Musings on Markets) • A New Wall Street Trade Is Powering Gold and Hitting Currencies: Investors are pouring money into dollar alternatives …",
+            "url": "https://ritholtz.com/2025/10/10-thursday-am-reads-470/",
+            "urlToImage": "https://ritholtz.com/wp-content/uploads/2026/12/top10-1.png",
+            "publishedAt": "2025-10-09T10:30:02Z",
+            "content": "A “Fairly Highly Valued” Market”: The Fed Chair Opines on Stocks, but should we listen? (Musings on Markets)\r\nA New Wall Street Trade Is Powering Gold and Hitting Currencies: Investors are pouring mo… [+2367 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Forbes"
+            },
+            "author": "Billy Bambrough, Senior Contributor, \n Billy Bambrough, Senior Contributor\n https://www.forbes.com/sites/billybambrough/",
+            "title": "The Fed Just Quietly Confirmed A Huge Bitcoin And Crypto Price Game-Changer",
+            "description": "Bitcoin and crypto analysts are betting a return of liquidity will propel the bitcoin price higher in the months ahead...",
+            "url": "https://www.forbes.com/sites/digital-assets/2025/10/30/the-fed-just-quietly-confirmed-a-huge-bitcoin-and-crypto-price-game-changer/",
+            "urlToImage": "https://imageio.forbes.com/specials-images/imageserve/63020d5a58234c4b60fa8c68/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+            "publishedAt": "2025-10-30T11:30:25Z",
+            "content": "Bitcoin dropped sharply following the Federal Reserves second consecutive interest rate cut, with traders balking at surprisingly hawkish comments from chair Jerome Powell (even as traders brace for … [+3603 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Internet"
+            },
+            "author": "info@thehackernews.com (The Hacker News)",
+            "title": "U.K. Police Just Seized £5.5 Billion in Bitcoin — The World’s Largest Crypto Bust",
+            "description": "A Chinese national has been convicted for her role in a fraudulent cryptocurrency scheme after law enforcement authorities in the U.K. confiscated £5.5 billion (about $7.39 billion) during a raid of her home in London.\nThe cryptocurrency seizure, amounting to…",
+            "url": "https://thehackernews.com/2025/09/uk-police-just-seized-55-billion-in.html",
+            "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzMQ2yoPqCl5OZLhhIUpOmPzIifGsll7ooZiL_5Wl9BfF506sp-1pOTeUdgAVgkxea2s1kbY5cnjydQBYUnLaiEahyEEb5Vl0-LPn1XRx2ZCpWLg4b05Mz94cWBXMWlosYMdW4xtOwDy19hQq0ZTsCgpLT5ATsusK2VAWQc3R9BKdqHfYOvPP9bs11v36q/s728-rw-e365/bitcoin.jpg",
+            "publishedAt": "2025-09-30T08:23:00Z",
+            "content": "A Chinese national has been convicted for her role in a fraudulent cryptocurrency scheme after law enforcement authorities in the U.K. confiscated £5.5 billion (about $7.39 billion) during a raid of … [+3780 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Gizmodo.com"
+            },
+            "author": "Matt Novak",
+            "title": "If You Can Read This, You’re About to Get Scammed",
+            "description": "Scammers are pretending to be Elon Musk. They're stealing millions from hard-working people.",
+            "url": "https://gizmodo.com/elon-musk-spacex-neuralink-grok-xai-investment-scam-2000669248",
+            "urlToImage": "https://gizmodo.com/app/uploads/2025/03/elon-muks-fake-hospital-AI-1200x675.jpg",
+            "publishedAt": "2025-10-13T17:30:01Z",
+            "content": "Did you find this article by typing in the name of a website associated with Elon Musk? Did it sound like you could invest in SpaceX, Neuralink, or one of Musk’s AI ventures like Grok and xAI? It’s f… [+5259 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "The Indian Express"
+            },
+            "author": "Reuters",
+            "title": "Bitcoin hits new all-time record high",
+            "description": "Bitcoin's ascent has coincided with the weakness of the U.S. dollar against major peers as Trump's tariffs on U.S. trade partners and uncertainty about their impact have prompted investors to diversify away from U.S. assets",
+            "url": "https://indianexpress.com/article/technology/tech-news-technology/bitcoin-hits-new-all-time-record-high-10292399/",
+            "urlToImage": "https://images.indianexpress.com/2025/07/crypto-1600.jpg",
+            "publishedAt": "2025-10-07T05:15:22Z",
+            "content": "Bitcoin hit a new record high on Monday as the world’s largest cryptocurrency by market value continued to benefit from strong investor demand. The rally since the start of the year has been fueled b… [+1544 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Forbes"
+            },
+            "author": "Nina Bambysheva, Forbes Staff, \n Nina Bambysheva, Forbes Staff\n https://www.forbes.com/sites/crypto-confidential/",
+            "title": "Trump’s Crypto Adviser’s Quixotic Quest To Build A Leading Bitcoin Bank",
+            "description": "Bitcoin Magazine publisher David Bailey believes he can turn a tiny Utah healthcare clinic into the Berkshire Hathaway of bitcoin. The stock market isn’t buying it.",
+            "url": "https://www.forbes.com/sites/ninabambysheva/2025/10/30/trumps-crypto-advisers-quixotic-quest-to-build-a-leading-bitcoin-bank/",
+            "urlToImage": "https://imageio.forbes.com/specials-images/imageserve/690120e00ef756dbeb02f583/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+            "publishedAt": "2025-10-30T10:30:00Z",
+            "content": "David Bailey, CEO of KindlyMD\r\nKindlyMD\r\nIts been in David Baileys words, a Saving Private Ryan-style combat. Over the past six months, the 35-year-old CEO of Nakamoto Holdings, a digital asset treas… [+8228 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Forbes"
+            },
+            "author": "Jill Goldenziel, Contributor, \n Jill Goldenziel, Contributor\n https://www.forbes.com/sites/jillgoldenziel/",
+            "title": "$15 Billion Bitcoin Seizure Exposes Challenges For US Crypto Reserve Strategy",
+            "description": "The US seized $15 billion in Bitcoin from a transnational crime ring—testing Trump's proposed Strategic Bitcoin Reserve and revealing national security risks from crypto.",
+            "url": "https://www.forbes.com/sites/jillgoldenziel/2025/10/18/15-billion-bitcoin-seizure-raises-questions-for-trumps-crypto-reserve-strategy/",
+            "urlToImage": "https://imageio.forbes.com/specials-images/imageserve/68f2d86ceaf97d3f4e95872d/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+            "publishedAt": "2025-10-18T12:00:11Z",
+            "content": "RUSSIA - 2025/01/29: In this photo illustration, the new Bitcoin token is photographed on US $100 bills featuring Benjamin Franklin. US President Donald Trump on Thursday, January 23, ordered the cre… [+7603 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Forbes"
+            },
+            "author": "Billy Bambrough, Senior Contributor, \n Billy Bambrough, Senior Contributor\n https://www.forbes.com/sites/billybambrough/",
+            "title": "It’s ‘Over’—Bitcoin Suddenly Braced For A Massive 2026 Crypto Price Shock After Serious Crash Warning",
+            "description": "Bitcoin has suddenly dropped toward $100,000, accelerating a sudden sell-off that hit the bitcoin price and crypto market last week...",
+            "url": "https://www.forbes.com/sites/digital-assets/2025/10/18/this-will-be-brutal-bitcoin-suddenly-goes-into-free-fall-as-price-crash-panic-wipes-600-billion-from-crypto/",
+            "urlToImage": "https://imageio.forbes.com/specials-images/imageserve/68650c9216eb90a8fe28eb6c/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+            "publishedAt": "2025-10-18T11:34:59Z",
+            "content": "10/18 update below. This post was originally published on October 17\r\nBitcoin has suddenly dropped toward $100,000, accelerating a sell-off that hit the bitcoin price last week and sparked fears of a… [+5230 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Forbes"
+            },
+            "author": "Billy Bambrough, Senior Contributor, \n Billy Bambrough, Senior Contributor\n https://www.forbes.com/sites/billybambrough/",
+            "title": "‘Shocking’ U.S. Dollar Collapse Fear Drives Wild Bitcoin And Gold Price Predictions",
+            "description": "Influential bitcoin developer Samson Mow has predicted the U.S. bitcoin reserve will unleash “massive” nation-state “panic” as they rush to catch up...",
+            "url": "https://www.forbes.com/sites/digital-assets/2025/09/30/panic-warning-suddenly-puts-bitcoin-on-the-brink-of-a-massive-price-shock/",
+            "urlToImage": "https://imageio.forbes.com/specials-images/imageserve/6456424532c7f204c1e31892/0x0.jpg?format=jpg&crop=2151,1210,x289,y415,safe&height=900&width=1600&fit=bounds",
+            "publishedAt": "2025-09-30T12:18:49Z",
+            "content": "09/30 update below. This post was originally published on September 29\r\nBitcoin and crypto prices have bounced back after dropping sharply earlier this month amid fears of a Federal Reserve flip.\r\nSi… [+5548 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Forbes"
+            },
+            "author": "Billy Bambrough, Senior Contributor, \n Billy Bambrough, Senior Contributor\n https://www.forbes.com/sites/billybambrough/",
+            "title": "This ‘Will Be Brutal’—Bitcoin Suddenly Goes Into Free Fall As Price Crash Panic Wipes $600 Billion From Crypto",
+            "description": "Bitcoin has suddenly dropped toward $100,000, accelerating a sudden sell-off that hit the bitcoin price and crypto market last week...",
+            "url": "https://www.forbes.com/sites/digital-assets/2025/10/17/this-will-be-brutal-bitcoin-suddenly-goes-into-free-fall-as-price-crash-panic-wipes-600-billion-from-crypto/",
+            "urlToImage": "https://imageio.forbes.com/specials-images/imageserve/68650c9216eb90a8fe28eb6c/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+            "publishedAt": "2025-10-17T08:22:57Z",
+            "content": "Bitcoin has suddenly dropped toward $100,000, accelerating a sell-off that hit the bitcoin price last week and sparked fears of a wider crypto crash.\r\nSign up now for \r\nCryptoCodex\r\nA free crypto new… [+2366 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Biztoc.com"
+            },
+            "author": "investors.com",
+            "title": "Bitcoin Miners Jump On Iren AI Contract News",
+            "description": "Iren continues to expand its AI cloud services business. Bitcoin miners rally. Bitcoin holds near record highs.\nThe post Bitcoin Miners Jump On Iren AI Contract News appeared first on Investor's Business Daily.",
+            "url": "https://biztoc.com/x/b2d08a9d245a7136",
+            "urlToImage": "https://biztoc.com/cdn/950/og.png",
+            "publishedAt": "2025-10-07T13:29:57Z",
+            "content": "Iren continues to expand its AI cloud services business. Bitcoin miners rally. Bitcoin holds near record highs.The post Bitcoin Miners Jump On Iren AI Contract News appeared first on Investor's Busin… [+69 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Techmeme.com"
+            },
+            "author": null,
+            "title": "Meanwhile, a Bermuda-regulated bitcoin life insurance provider, raised $82M from Apollo, Bain Capital, Haun Ventures, and others, after a $40M Series A in April (Muyao Shen/Bloomberg)",
+            "description": "Muyao Shen / Bloomberg:\nMeanwhile, a Bermuda-regulated bitcoin life insurance provider, raised $82M from Apollo, Bain Capital, Haun Ventures, and others, after a $40M Series A in April  —  Apollo, Northwestern Mutual, Pantera Capital and Stillmark are joining…",
+            "url": "https://www.techmeme.com/251007/p12",
+            "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ivUHcLMtwbKs/v0/1200x800.jpg",
+            "publishedAt": "2025-10-07T13:05:12Z",
+            "content": "About This Page\r\nThis is a Techmeme archive page.\r\nIt shows how the site appeared at 9:05 AM ET, October 7, 2025.\r\nThe most current version of the site as always is available at our home page.\r\nTo vi… [+69 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Coincentral.com"
+            },
+            "author": "Trader Edge",
+            "title": "Mystery Trader Made $160M Shorting Before Tariff Bombshell...",
+            "description": "Mystery Trader Made $160M Shorting Before Tariff Bombshell...\r\n\n \n \n \n (Second column, 1st story, link)\r\n\n \r\n\n \r\n\n \n Related stories:How Did He Know?\r\nThe Big Crash: Are we really heading for another 1929?\r\nMarkets braced for chaos after record crypto selloff…",
+            "url": "https://coincentral.com/how-one-trader-made-160-million-shorting-crypto-before-trumps-china-tariff-bombshell/",
+            "urlToImage": "https://coincentral.com/wp-content/uploads/2025/09/Screenshot-2025-08-22-at-10-19-55-Bitcoin-Price-Prediction-BTC-Must-Hold-110K-to-Avoid-Collapse-—-Traders-Flock-Into-RTX-Volatility-Play-Google-Docs.webp",
+            "publishedAt": "2025-10-12T10:04:37Z",
+            "content": "TLDR\r\n<ul><li>A crypto whale made over $160 million in profit by shorting Bitcoin and Ethereum on Hyperliquid ahead of Trump’s 100% China tariff announcement</li><li>The trader closed all ETH short p… [+3071 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Phys.Org"
+            },
+            "author": "Jason Tian, Angel Zhong",
+            "title": "This was the best way to invest $1,000—back in 2010",
+            "description": "Over the past few years, markets have been on a wild ride. The price of gold has soared to record highs. Bitcoin is trading above US$100,000 (about A$150,000), at levels that once seemed unthinkable.",
+            "url": "https://phys.org/news/2025-10-invest.html",
+            "urlToImage": "https://scx2.b-cdn.net/gfx/news/2025/this-was-the-best-way.jpg",
+            "publishedAt": "2025-10-28T14:31:04Z",
+            "content": "Over the past few years, markets have been on a wild ride. The price of gold has soared to record highs. Bitcoin is trading above US$100,000 (about A$150,000), at levels that once seemed unthinkable.… [+5899 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Forbes"
+            },
+            "author": "Chris Dobstaff, Forbes Staff, \n Chris Dobstaff, Forbes Staff\n https://www.forbes.com/sites/chrisdobstaff/",
+            "title": "Forbes Daily: Trump’s Bitcoin Renaissance",
+            "description": "Today’s Forbes Daily covers the latest on trade with China, declining consumer sentiment, a billionaire’s $400,000 treehouse and the race for NYC’s casinos.",
+            "url": "https://www.forbes.com/sites/chrisdobstaff/2025/10/13/forbes-daily-trumps-bitcoin-renaissance/",
+            "urlToImage": "https://imageio.forbes.com/specials-images/imageserve/68ece77ff3f0bd5f03c9d3df/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+            "publishedAt": "2025-10-13T12:35:25Z",
+            "content": "During his first term in office, President Donald Trump wanted little to do with cryptocurrency, tweeting in 2019 that cryptos value was based on thin air.\r\nLess than a decade later, Trump is now one… [+8283 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Forbes"
+            },
+            "author": "Korok Ray, Contributor, \n Korok Ray, Contributor\n https://www.forbes.com/sites/korokray/",
+            "title": "Optimal Threshold Signatures In Bitcoin",
+            "description": "Balancing security and usability in self-custody",
+            "url": "https://www.forbes.com/sites/digital-assets/2025/10/30/optimal-threshold-signatures-in-bitcoin/",
+            "urlToImage": "https://imageio.forbes.com/specials-images/imageserve/690370462d6c341ba96a72cd/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+            "publishedAt": "2025-10-30T14:15:32Z",
+            "content": "Optimal Multi-Signature Threshold\r\ngetty\r\nMy PhD student and I just finished a new research paper on multisignature (threshold) signatures in Bitcoin. In Bitcoin, ownership isnt physical; its cryptog… [+3926 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Forbes"
+            },
+            "author": "Korok Ray, Contributor, \n Korok Ray, Contributor\n https://www.forbes.com/sites/korokray/",
+            "title": "Could A Bitcoin Miner Ever Become A Monopolist?",
+            "description": "Some consequences of the Bitcoin difficulty adjustment make mining unique.",
+            "url": "https://www.forbes.com/sites/digital-assets/2025/10/08/could-a-bitcoin-miner-ever-become-a-monopolist/",
+            "urlToImage": "https://imageio.forbes.com/specials-images/imageserve/68e65d2bbc53634719cb9414/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+            "publishedAt": "2025-10-08T13:00:39Z",
+            "content": "Bitcoin Mining Concept - BitMonopoly\r\ngetty\r\nEarly Facebook investor Peter Thiel once advised future startup founders to aim to build monopoliesand investors to buy them. By definition, a monopoly ha… [+3823 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Forbes"
+            },
+            "author": "Trefis Team, Contributor, \n Trefis Team, Contributor\n https://www.forbes.com/sites/greatspeculations/people/trefis/",
+            "title": "Buy or Sell BTDR Stock at $26?",
+            "description": "This transition reflects an emerging trend among Bitcoin miners.",
+            "url": "https://www.forbes.com/sites/greatspeculations/2025/10/16/buy-or-sell-btdr-stock-at-26/",
+            "urlToImage": "https://imageio.forbes.com/specials-images/imageserve/68f0ece021ad1d1a210c704b/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+            "publishedAt": "2025-10-16T13:30:37Z",
+            "content": "CANADA - 2025/05/29: In this photo illustration, the Bitdeer Technologies Group logo is seen displayed on a smartphone screen. (Photo Illustration by Thomas Fuller/SOPA Images/LightRocket via Getty I… [+6647 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "Ramzan Karmali",
+            "title": "U.S./China trade deal - Rare earths, Soybeans, Fentanyl",
+            "description": "The U.S. and China have reached a framework agreement for a trade deal, with 100% tariffs coming off the table - according to Secretary of the Treasury Scott...",
+            "url": "https://finance.yahoo.com/video/u-china-trade-deal-rare-121934636.html",
+            "urlToImage": "https://s.yimg.com/ny/api/res/1.2/xYZz0PmueLGF718FD5cv6Q--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NzY-/https://s.yimg.com/os/creatr-uploaded-images/2025-10/121cefd0-b32a-11f0-af76-5c317a80b0be",
+            "publishedAt": "2025-10-27T12:19:34Z",
+            "content": "The US and China have reached a framework for a trade deal. This time, and I think it's the first time, it's not just the US side or the China side hinting at progress. \r\nBessent has said it and Chin… [+1768 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "Jim Edwards",
+            "title": "Global selloff underway as traders sour on U.S. government shutdown and doubts about the Fed grow",
+            "description": "It’s not chaos but it’s not good.",
+            "url": "https://finance.yahoo.com/news/global-selloff-underway-traders-sour-102317592.html",
+            "urlToImage": "https://s.yimg.com/ny/api/res/1.2/hkREGJLdYK6W4kIdJq8C8Q--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD04NDE-/https://media.zenfs.com/en/fortune_175/a9d9505c1044c44147995d9e3aa0718b",
+            "publishedAt": "2025-10-10T10:23:17Z",
+            "content": "<ul><li>Stocks sold off in Asia this morning and Europe ticked down as well. U.S. futures were marginally down before the bell following yesterday’s 0.28% decline in the S&amp;P 500. Analysts pointed… [+3779 chars]"
+        },
+        {
+            "source": {
+                "id": "cnn",
+                "name": "CNN"
+            },
+            "author": "Kara Scannell, CNN",
+            "title": "Feds seize $15 billion in crypto from ‘pig butchering’ scheme involving forced labor camps",
+            "description": "Federal prosecutors seized $15 billion in cryptocurrency from an investment scheme known as “pig butchering” that they allege emanated from forced labor...",
+            "url": "https://www.cnn.com/2025/10/14/politics/cryptocurrency-investment-scheme-charges-forced-labor-camps",
+            "urlToImage": "https://media.zenfs.com/en/cnn_articles_875/97052634a6adebd919d6bed40f19ca80",
+            "publishedAt": "2025-10-14T20:46:02Z",
+            "content": "Phone farm in evidence in case of crypto 'pig farming.' - US Justice Department\r\nFederal prosecutors seized $15 billion in cryptocurrency from an investment scheme known as pig butchering that they a… [+5006 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "BeInCrypto"
+            },
+            "author": "Ananda Banerjee",
+            "title": "3 Altcoins Crypto Whales Are Buying Ahead of October Rate Cuts",
+            "description": "Whales are quietly adding these 3 altcoins ahead of October rate cuts, hinting at early positioning before the next big market move.",
+            "url": "https://beincrypto.com/altcoins-crypto-whales-buying-before-october-fed-rate-cuts/",
+            "urlToImage": "https://s.yimg.com/ny/api/res/1.2/J0vgvMOlqZ8nE0Mqx0Pf7A--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NzU-/https://media.zenfs.com/en/beincrypto_us_662/5c9bb72cd7e419137a8b80cc958a2fe9",
+            "publishedAt": "2025-10-18T07:56:10Z",
+            "content": "Crypto Whales React as Bitcoin, Ethereum Crash on Tariff Fears. Photo by BeInCrypto\r\nAfter two sharp market drops this month, altcoins are again drawing attention from large investors. Despite broade… [+5434 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "MarketWatch"
+            },
+            "author": "Kenneth Rapoza",
+            "title": "This one buyer has been driving gold’s surge — and could easily trigger its fall",
+            "description": "If China’s demand slows, gold’s price will decline. Much is riding on U.S.-China politics.",
+            "url": "https://www.marketwatch.com/story/this-one-buyer-is-driving-golds-surge-and-could-easily-trigger-its-fall-bc02e323",
+            "urlToImage": "https://s.yimg.com/ny/api/res/1.2/FntIvp7mnlGyf.9SYdSo8g--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02MDA-/https://media.zenfs.com/en/marketwatch_hosted_869/6caaf77f7c38b3b63bdc9e96d0da2231",
+            "publishedAt": "2025-10-21T19:26:00Z",
+            "content": "- Getty Images\r\nIf someone told you in January to put $10,000 into gold GC00 instead of the Nasdaq Composite COMP or a bitcoin BTCUSD exchange-traded fund and that youd thank them by October, you mig… [+5707 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Biztoc.com"
+            },
+            "author": "coindesk.com",
+            "title": "Bitcoin Rebounds as $319M in Shorts Are Liquidated While Traders Eye U.S.-China Talks",
+            "description": "Bitcoin Rebounds as $319M in Shorts Are Liquidated While Traders Eye U.S.-China Talks\nBitcoin cleared $112,000 on heavy volume and hovered near $114,500 late Sunday (UTC), while CoinGlass showed $319 million of short positions liquidated over 24 hours.\nWhat t…",
+            "url": "https://biztoc.com/x/3d2f01d719578690",
+            "urlToImage": "https://biztoc.com/cdn/3d2f01d719578690_s.webp",
+            "publishedAt": "2025-10-27T01:05:16Z",
+            "content": "Bitcoin Rebounds as $319M in Shorts Are Liquidated While Traders Eye U.S.-China TalksBitcoin cleared $112,000 on heavy volume and hovered near $114,500 late Sunday (UTC), while CoinGlass showed $319 … [+140 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Biztoc.com"
+            },
+            "author": "finance.yahoo.com",
+            "title": "Strategy Boosts Bitcoin Holdings to 640,250 BTC After $27.2M Purchase",
+            "description": "Strategy Inc. has expanded its already-massive Bitcoin treasury, acquiring an additional 220 BTC for $27.2 million at an average price of $123,561 per bitcoin during the week of October 6–12.\nThe company’s total Bitcoin holdings now stand at 640,250 BTC, purc…",
+            "url": "https://biztoc.com/x/16014371ac9563b8",
+            "urlToImage": "https://biztoc.com/cdn/16014371ac9563b8_s.webp",
+            "publishedAt": "2025-10-13T12:41:03Z",
+            "content": "Strategy Inc. has expanded its already-massive Bitcoin treasury, acquiring an additional 220 BTC for $27.2 million at an average price of $123,561 per bitcoin during the week of October 612.The compa… [+149 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Biztoc.com"
+            },
+            "author": "tech.co",
+            "title": "Bitcoin Miners Are Pivoting to Powering AI Instead",
+            "description": "Key Takeaways\n \n \nMany bitcoin miners are converting their data centers to handle AI computing.\nThe value of bitcoin mining drops by 50% every four years due to “halving” events.\nBitcoin data centers offer consistent computing power in cheap locations — just …",
+            "url": "https://biztoc.com/x/c7da99b388030403",
+            "urlToImage": "https://biztoc.com/cdn/c7da99b388030403_s.webp",
+            "publishedAt": "2025-10-28T00:28:04Z",
+            "content": "Key Takeaways\r\nMany bitcoin miners are converting their data centers to handle AI computing.The value of bitcoin mining drops by 50% every four years due to halving events.Bitcoin data centers offer … [+127 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Biztoc.com"
+            },
+            "author": "coindesk.com",
+            "title": "Bitcoin Treasury Firms Now Valued at Less Than Their BTC Holdings Amid Crumbled Sentiment",
+            "description": "Bitcoin Treasury Firms Now Valued at Less Than Their BTC Holdings Amid Crumbled Sentiment\nSector giant Strategy (MSTR) still trades at a premium to its bitcoin stack, but maybe not for long if the trend continues.\nWhat to know:\n- Top 20 pure-play bitcoin trea…",
+            "url": "https://biztoc.com/x/0fc693b1673f06cd",
+            "urlToImage": "https://biztoc.com/cdn/0fc693b1673f06cd_s.webp",
+            "publishedAt": "2025-10-25T16:07:42Z",
+            "content": "Bitcoin Treasury Firms Now Valued at Less Than Their BTC Holdings Amid Crumbled SentimentSector giant Strategy (MSTR) still trades at a premium to its bitcoin stack, but maybe not for long if the tre… [+138 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Biztoc.com"
+            },
+            "author": "coindesk.com",
+            "title": "The Bitcoin White Paper Offered a Blueprint for a More Reliable Financial System",
+            "description": "The Bitcoin White Paper Offered a Blueprint for a More Reliable Financial System\nSatoshi Nakamoto’s Bitcoin white paper did not describe the end of Bitcoin’s development but the beginning, argues Voltage’s Bobby Shell.\nSeventeen years after its publication, t…",
+            "url": "https://biztoc.com/x/fcda1f3c9c5d79e6",
+            "urlToImage": "https://biztoc.com/cdn/fcda1f3c9c5d79e6_s.webp",
+            "publishedAt": "2025-10-31T18:10:24Z",
+            "content": "The Bitcoin White Paper Offered a Blueprint for a More Reliable Financial SystemSatoshi Nakamotos Bitcoin white paper did not describe the end of Bitcoins development but the beginning, argues Voltag… [+138 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Forbes"
+            },
+            "author": "Brandon Kochkodin, Forbes Staff, \n Brandon Kochkodin, Forbes Staff\n https://www.forbes.com/sites/brandonkochkodin/",
+            "title": "Why Gold Is Beating Bitcoin This Year",
+            "description": "Gold is on top in 2025 while bitcoin trails. But past patterns suggest the digital asset could still close the gap before year-end.",
+            "url": "https://www.forbes.com/sites/brandonkochkodin/2025/09/30/gold-vs-bitcoin/",
+            "urlToImage": "https://imageio.forbes.com/specials-images/imageserve/68dc114b6d3d22ebd4b82c88/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+            "publishedAt": "2025-09-30T18:04:30Z",
+            "content": "Many early bitcoin investors came from the gold world, drawn by the same distrust of paper money. (Photo illustration by Edward Smith/Getty Images)\r\nGetty Images\r\nBitcoiners rarely pine for golds old… [+6158 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Forbes"
+            },
+            "author": "Trefis Team, Contributor, \n Trefis Team, Contributor\n https://www.forbes.com/sites/greatspeculations/people/trefis/",
+            "title": "Will Ethereum Outperform Bitcoin In 2026?",
+            "description": "Ethereum’s impressive 120% rise over the past six months, reaching approximately $4,000, has significantly eclipsed Bitcoin’s modest 20% increase during this timeframe.",
+            "url": "https://www.forbes.com/sites/greatspeculations/2025/10/29/will-ethereum-outperform-bitcoin-in-2026/",
+            "urlToImage": "https://imageio.forbes.com/specials-images/imageserve/68e50ece1f970e719d5bcc6c/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+            "publishedAt": "2025-10-29T13:14:08Z",
+            "content": "CANADA - 2025/08/23: In this photo illustration, the Ethereum logo is seen displayed on a smartphone screen. (Photo Illustration by Thomas Fuller/SOPA Images/LightRocket via Getty Images)\r\nSOPA Image… [+5937 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Gizmodo.com"
+            },
+            "author": "Matt Novak",
+            "title": "Elon Musk Fans Are Still Losing Ridiculous Amounts of Money to Crypto Scams",
+            "description": "\"I was devastated knowing I fell for something like this,\" wrote one person in Florida who said they lost $41,000.",
+            "url": "https://gizmodo.com/elon-musk-tesla-bitcoin-crypto-scams-price-2000666537",
+            "urlToImage": "https://gizmodo.com/app/uploads/2025/03/DOGE-1200x675.jpg",
+            "publishedAt": "2025-10-03T14:00:30Z",
+            "content": "If you’re going to run a crypto scam, it makes sense to invoke Elon Musk’s name. He is the wealthiest man in the world, after all, recently surpassing a net worth of $500 billion according to Forbes.… [+35371 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Forbes"
+            },
+            "author": "Billy Bambrough, Senior Contributor, \n Billy Bambrough, Senior Contributor\n https://www.forbes.com/sites/billybambrough/",
+            "title": "‘It’s Game Over’—‘Imminent’ Fed U.S. Dollar ‘Crisis’ Predicted To Spark Bitcoin Price Tipping Point As Gold Soars",
+            "description": "Analysts are warning of an “imminent dollar and financial crisis\" that’s put bitcoin on the brink...",
+            "url": "https://www.forbes.com/sites/digital-assets/2025/10/19/its-game-over-imminent-fed-us-dollar-crisis-predicted-to-spark-bitcoin-price-tipping-point-as-gold-soars/",
+            "urlToImage": "https://imageio.forbes.com/specials-images/imageserve/652281c5904439112e9cb52c/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+            "publishedAt": "2025-10-19T11:30:04Z",
+            "content": "Bitcoin has collapsed in recent weeks, with a flash crash panic triggering catastrophic bitcoin price predictions (just as Elon Musk breaks his silence on bitcoin).\r\nSign up now for \r\nCryptoCodex\r\nA … [+4080 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Forbes"
+            },
+            "author": "Billy Bambrough, Senior Contributor, \n Billy Bambrough, Senior Contributor\n https://www.forbes.com/sites/billybambrough/",
+            "title": "‘Fund The AI Arms Race’—Elon Musk Is Quietly Backing Bitcoin And Issued A ‘Fake Fiat Currency’ Dollar Warning",
+            "description": "Elon Musk has once again quietly signaled his support of bitcoin...",
+            "url": "https://www.forbes.com/sites/digital-assets/2025/10/14/fund-the-ai-arms-race-elon-musk-is-backing-bitcoin-and-issued-a-fake-fiat-currency-dollar-warning/",
+            "urlToImage": "https://imageio.forbes.com/specials-images/imageserve/683fe517b7f0bb8b55cd2849/0x0.jpg?format=jpg&crop=1467,825,x542,y64,safe&height=900&width=1600&fit=bounds",
+            "publishedAt": "2025-10-14T13:39:17Z",
+            "content": "Elon Musk, the Tesla billionaire who fell out with U.S. president Donald Trump over his $37 trillion debt-raising tax and spend bill, has once again quietly signaled his support of bitcoineven as a s… [+3675 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Forbes"
+            },
+            "author": "Aaron Stanley, Contributor, \n Aaron Stanley, Contributor\n https://www.forbes.com/sites/astanley/",
+            "title": "‘And Then You Win’ Book Tells The Secrets Of Bitfury’s Bitcoin Empire",
+            "description": "Insider account of Bitfury's early years provides new perspective on bitcoin history",
+            "url": "https://www.forbes.com/sites/astanley/2025/10/29/and-then-you-win-book-tells-the-secrets-of-bitfurys-bitcoin-empire/",
+            "urlToImage": "https://imageio.forbes.com/specials-images/imageserve/69014b9aa07a41545f5af13b/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+            "publishedAt": "2025-10-30T02:06:54Z",
+            "content": "Mining rigs of a super computer are pictured inside the bitcoin factory 'Genesis Farming' near Reykjavik, on March 16, 2018. - At the heart of Iceland's breathtaking lava fields stands one of the wor… [+11838 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Biztoc.com"
+            },
+            "author": "investors.com",
+            "title": "Bitcoin Selloff Continues, These Miners Tumble Amid Two Pieces Of News",
+            "description": "Bitcoin, crypto prices fall amid liquidations, ETF outflows. Bitfarms announces $500 million offering, Hive sees price target doubled.\nThe post Bitcoin Selloff Continues, These Miners Tumble Amid Two Pieces Of News appeared first on Investor's Business Daily.",
+            "url": "https://biztoc.com/x/2373013bc78cfaae",
+            "urlToImage": "https://biztoc.com/cdn/950/og.png",
+            "publishedAt": "2025-10-17T13:15:59Z",
+            "content": "Bitcoin, crypto prices fall amid liquidations, ETF outflows. Bitfarms announces $500 million offering, Hive sees price target doubled.The post Bitcoin Selloff Continues, These Miners Tumble Amid Two … [+118 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Gizmodo.com"
+            },
+            "author": "Ece Yildirim",
+            "title": "Trump Is Launching a Crypto Debit Card",
+            "description": "World Liberty Financial will offer a debit card in thee latest addition to Trump family's crypto empire.",
+            "url": "https://gizmodo.com/trump-is-launching-a-crypto-debit-card-2000666052",
+            "urlToImage": "https://gizmodo.com/app/uploads/2025/10/shutterstock_2434408243-1200x675.jpg",
+            "publishedAt": "2025-10-01T14:00:50Z",
+            "content": "After a stablecoin, digital token, a couple of memecoins, and a bitcoin mining platform, the Trump family is now looking to expand their crypto empire with a debit card.\r\nThe family’s crypto venture … [+2887 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "R-bloggers.com"
+            },
+            "author": "Selcuk Disci",
+            "title": "Nested Forecasting with Spark: Blockchain ETF Trends",
+            "description": "Bitcoin hit an all-time high of $125,664 on October 5. This increase was fueled by a historic net inflow of $3.24 billion into spot Bitcoin ETFs and rising public demand. In this article, we will predict the trend of two blockchain ETFs using nested forecasti…",
+            "url": "https://www.r-bloggers.com/2025/10/nested-forecasting-with-spark-blockchain-etf-trends/",
+            "urlToImage": "https://datageeek.com/wp-content/uploads/2025/10/nested.png?w=1024",
+            "publishedAt": "2025-10-10T12:19:52Z",
+            "content": "[This article was first published on DataGeeek, and kindly contributed to R-bloggers]. (You can report issue about the content on this page here)\r\nWant to share your content on R-bloggers? click here… [+4171 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Forbes"
+            },
+            "author": "Billy Bambrough, Senior Contributor, \n Billy Bambrough, Senior Contributor\n https://www.forbes.com/sites/billybambrough/",
+            "title": "‘Are They Planning To Sell?’—Elon Musk Suddenly Sets Crypto Price Alarm Bells Ringing After Breaking His Silence On Bitcoin",
+            "description": "Elon Musk’s rocket company SpaceX has moved almost $270 million worth of bitcoin, setting alarm bells ringing as crypto watchers ask if he’s \"planning to sell.\"",
+            "url": "https://www.forbes.com/sites/digital-assets/2025/10/21/are-they-planning-to-sell-elon-musk-suddenly-sets-crypto-price-alarm-bells-ringing-after-breaking-his-silence-on-bitcoin/",
+            "urlToImage": "https://imageio.forbes.com/specials-images/imageserve/66a0d68408e8de9296d6e544/0x0.jpg?format=jpg&crop=2071,1164,x0,y312,safe&height=900&width=1600&fit=bounds",
+            "publishedAt": "2025-10-21T12:08:09Z",
+            "content": "Bitcoin has swung wildly in recent weeks, with volatility returning this month following a quiet summer and traders suddenly braced for a 2026 bitcoin price shock.\r\nSign up now for \r\nCryptoCodex\r\nA f… [+2770 chars]"
+        }
+    ]
+}
